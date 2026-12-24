@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="_">
+      <UniqueIdentifier>{669e5408-b3b3-47ce-bd93-27a056563ae8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_\resource">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="_\root">
+      <UniqueIdentifier>{b85bba94-57ff-4c83-9997-7467950e65cb}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>_</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>_</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>_</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="main.def">
+      <Filter>_</Filter>
+    </None>
+    <None Include="..\..\CONTRIBUTING.md">
+      <Filter>_\root</Filter>
+    </None>
+    <None Include="..\..\CREDITS.md">
+      <Filter>_\root</Filter>
+    </None>
+    <None Include="..\..\README.md">
+      <Filter>_\root</Filter>
+    </None>
+    <None Include="..\..\.gitattributes">
+      <Filter>_\root</Filter>
+    </None>
+    <None Include="..\..\.gitignore">
+      <Filter>_\root</Filter>
+    </None>
+    <None Include="..\..\LICENSE">
+      <Filter>_\root</Filter>
+    </None>
+  </ItemGroup>
+</Project>
